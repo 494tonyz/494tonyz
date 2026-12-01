@@ -1,9 +1,16 @@
 
 # RONINXYZ THE MATRIX
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=700&color=00FF41&center=true&vCenter=true&width=650&lines=WAKE+UP%2C+RONIN...;SYSTEMS+ARE+UNDER+OBSERVATION;RUST+%7C+NETWORKS+%7C+BLUE+TEAM;DEFEND+THE+SYSTEM](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=2500\&pause=700\&color=00FF41\&center=true\&vCenter=true\&width=650\&lines=WAKE+UP%2C+RONIN...;SYSTEMS+ARE+UNDER+OBSERVATION;RUST+%7C+NETWORKS+%7C+BLUE+TEAM;DEFEND+THE+SYSTEM)" alt="Typing SVG" /> \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/IDENTITY-RONINXYZ-00ff41?style=for-the-badge&labelColor=000000](https://img.shields.io/badge/IDENTITY-RONINXYZ-00ff41?style=for-the-badge\&labelColor=000000)" />   \<img src="[https://img.shields.io/badge/STATUS-ONLINE-00ff41?style=for-the-badge&labelColor=000000](https://img.shields.io/badge/STATUS-ONLINE-00ff41?style=for-the-badge\&labelColor=000000)" />   \<img src="[https://img.shields.io/badge/CLASS-BLUE%20TEAM-00ff41?style=for-the-badge&labelColor=000000](https://img.shields.io/badge/CLASS-BLUE%20TEAM-00ff41?style=for-the-badge\&labelColor=000000)" /> \</p>
+# RONINXYZ // THE MATRIX
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=700&color=00FF41&center=true&vCenter=true&width=650&lines=WAKE+UP%2C+RONIN...;SYSTEMS+ARE+UNDER+OBSERVATION;RUST+%7C+NETWORKS+%7C+BLUE+TEAM;DEFEND+THE+SYSTEM)
+
+![IDENTITY](https://img.shields.io/badge/IDENTITY-RONINXYZ-00ff41?style=for-the-badge&labelColor=000000)
+![STATUS](https://img.shields.io/badge/STATUS-ONLINE-00ff41?style=for-the-badge&labelColor=000000)
+![CLASS](https://img.shields.io/badge/CLASS-BLUE%20TEAM-00ff41?style=for-the-badge&labelColor=000000)
+
+---
 
 ---
 
