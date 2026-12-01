@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="assets/satellite.svg" width="500" alt="Satellite Uplink"/>
+</p>
 
 
 <p align="center">
