@@ -1,11 +1,5 @@
 
 
-<p align="center">
-  <b style="color:#00BFFF">BLUE TEAM // DEFENSIVE</b>
-  &nbsp; VS &nbsp;
-  <b style="color:#FF3333">RED TEAM // OFFENSIVE</b>
-</p>
-
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=BLUE+TEAM+%7C+DEFEND+THE+SYSTEM;RED+TEAM+%7C+ATTACK+SIMULATION;BLUE+TEAM+%7C+DETECT+%26+RESPOND;RED+TEAM+%7C+FIND+THE+WEAKNESS;BLUE+TEAM+VS+RED+TEAM" alt="Blue Team vs Red Team" />
