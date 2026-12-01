@@ -1,7 +1,7 @@
 
-# \<span style="color:#00ff41">RONINXYZ\</span> // THE MATRIX
+# RONINXYZ // THE MATRIX
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=700&color=00FF41&center=true&vCenter=true&width=650&lines=WAKE+UP%2C+RONIN...;SYSTEMS+ARE+UNDER+OBSERVATION;RUST+%7C+NETWORKS+%7C+BLUE+TEAM;DEFEND+THE+SYSTEM](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=2500\&pause=700\&color=00FF41\&center=true\&vCenter=true\&width=650\&lines=WAKE+UP%2C+RONIN...;SYSTEMS+ARE+UNDER+OBSERVATION;RUST+%7C+NETWORKS+%7C+BLUE+TEAM;DEFEND+THE+SYSTEM)." /> \</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=700&color=00FF41&center=true&vCenter=true&width=650&lines=WAKE+UP%2C+RONIN...;SYSTEMS+ARE+UNDER+OBSERVATION;RUST+%7C+NETWORKS+%7C+BLUE+TEAM;DEFEND+THE+SYSTEM](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=2500\&pause=700\&color=00FF41\&center=true\&vCenter=true\&width=650\&lines=WAKE+UP%2C+RONIN...;SYSTEMS+ARE+UNDER+OBSERVATION;RUST+%7C+NETWORKS+%7C+BLUE+TEAM;DEFEND+THE+SYSTEM)" alt="Typing SVG" /> \</p>
 
 \<p align="center">   \<img src="[https://img.shields.io/badge/IDENTITY-RONINXYZ-00ff41?style=for-the-badge&labelColor=000000](https://img.shields.io/badge/IDENTITY-RONINXYZ-00ff41?style=for-the-badge\&labelColor=000000)" />   \<img src="[https://img.shields.io/badge/STATUS-ONLINE-00ff41?style=for-the-badge&labelColor=000000](https://img.shields.io/badge/STATUS-ONLINE-00ff41?style=for-the-badge\&labelColor=000000)" />   \<img src="[https://img.shields.io/badge/CLASS-BLUE%20TEAM-00ff41?style=for-the-badge&labelColor=000000](https://img.shields.io/badge/CLASS-BLUE%20TEAM-00ff41?style=for-the-badge\&labelColor=000000)" /> \</p>
 
@@ -88,13 +88,14 @@ Learning through practical experiments, building tools, and understanding system
 
 ## // CONNECT
 
-\<p align="center">   \<a href="[https://github.com/roninXYZ](https://github.com/roninXYZ)">     \<img src="[https://img.shields.io/badge/GITHUB-RONINXYZ-00ff41?style=for-the-badge&logo=github&logoColor=00ff41&labelColor=000000](https://img.shields.io/badge/GITHUB-RONINXYZ-00ff41?style=for-the-badge\&logo=github\&logoColor=00ff41\&labelColor=000000)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/roninXYZ](https://github.com/roninXYZ)">
+&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-RONINXYZ-00ff41?style=for-the-badge&logo=github&logoColor=00ff41&labelColor=000000](https://img.shields.io/badge/GITHUB-RONINXYZ-00ff41?style=for-the-badge\&logo=github\&logoColor=00ff41\&labelColor=000000)" />
+&#x20; \</a>
+\</p>
 
-\<p align="center">   \<code>UNDERSTAND THE SYSTEM. MONITOR THE NETWORK. PROTECT THE INFRASTRUCTURE.\</code> \</p>
-
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B00,100:00FF41&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,50:003B00,100:00FF41\&height=100\&section=footer)" /> \</p>
-
-
-
+\<p align="center">
+&#x20; \<code>UNDERSTAND THE SYSTEM. MONITOR THE NETWORK. PROTECT THE INFRASTRUCTURE.\</code>
+\</p>
 
 
