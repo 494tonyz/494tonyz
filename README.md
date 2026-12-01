@@ -1,6 +1,7 @@
 
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=HELLO%2C+I+AM+RONINXYZ;WELCOME+TO+MY+SYSTEM;INITIALIZING+RED+TEAM+%2F+BLUE+TEAM;LOADING+SYSTEM...;ACCESS+GRANTED" alt="RoninXYZ Loading Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=BLUE+TEAM+%7C+DEFEND+THE+SYSTEM;RED+TEAM+%7C+ATTACK+SIMULATION;BLUE+TEAM+%7C+DETECT+%26+RESPOND;RED+TEAM+%7C+FIND+THE+WEAKNESS;BLUE+TEAM+VS+RED+TEAM" alt="Blue Team vs Red Team" />
 </p>
 
 <p align="center">
