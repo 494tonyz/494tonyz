@@ -1,5 +1,5 @@
 
-# RONINXYZ // THE MATRIX
+# RONINXYZ THE MATRIX
 
 \<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=700&color=00FF41&center=true&vCenter=true&width=650&lines=WAKE+UP%2C+RONIN...;SYSTEMS+ARE+UNDER+OBSERVATION;RUST+%7C+NETWORKS+%7C+BLUE+TEAM;DEFEND+THE+SYSTEM](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=2500\&pause=700\&color=00FF41\&center=true\&vCenter=true\&width=650\&lines=WAKE+UP%2C+RONIN...;SYSTEMS+ARE+UNDER+OBSERVATION;RUST+%7C+NETWORKS+%7C+BLUE+TEAM;DEFEND+THE+SYSTEM)" alt="Typing SVG" /> \</p>
 
