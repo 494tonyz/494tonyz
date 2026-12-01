@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/satellite.svg" width="500" alt="Satellite Uplink"/>
+  <img src="./ssets/satellite.svg" width="500" alt="Satellite Uplink"/>
 </p>
 
 
